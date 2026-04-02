@@ -2,11 +2,11 @@
 
 import os
 
-from flask import Flask
+from flask import Flask           
 
 from yatraai.config import Config
 from yatraai.prediction import MonumentPredictor
-from yatraai.routes import bp as main_bp
+from yatraai.routes import bp as main_bp        
 
 
 def create_app(config_class: type = Config) -> Flask:
